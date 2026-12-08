@@ -1,0 +1,17 @@
+lib/
+├── main.dart
+├── models/
+│   └── entry.dart          # Data model + JSON/DB serialization
+├── services/
+│   └── storage_service.dart # Local persistence (SQLite / Hive)
+├── providers/              # Or bloc/riverpod/change_notifier
+│   └── entry_provider.dart
+├── screens/
+│   ├── home_screen.dart
+│   └── add_entry_screen.dart
+└── widgets/
+    ├── summary_card.dart
+    └── entry_tile.dart
+test/
+├── entry_model_test.dart    # Unit test for calculations & serialization
+└── home_screen_test.dart    # Basic widget test
